@@ -2271,3 +2271,10 @@ button,
     border-top: 0;
     margin-top: 0;
     padding-top: 0; }
+/* Fix course iframe height so it fits on screen without scrolling */
+iframe {
+  width: 100%;
+  height: 85vh;
+  border: none;
+  display: block;
+}
